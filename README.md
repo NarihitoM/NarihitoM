@@ -49,36 +49,6 @@
 
 </div>
 
-## Featured projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**MultimateAi**](https://github.com/NarihitoM/MultimateAi) | Agentic software application with many services and AI model providers | TypeScript |
-| [**AutoDesk**](https://github.com/NarihitoM/AutoDesk) | Windows tray app: right-drag any part of the screen and get an AI answer, plus live speech-to-text chat that runs offline | Electron, React, whisper.cpp |
-| [**MultimateAi MCP Server**](https://github.com/NarihitoM/MultimateAi-MCPServer) | MCP server for Telegram, Notion, Slack, Firecrawl, and Google services | TypeScript, MCP |
-| [**UIT Timetable AI Agent**](https://github.com/NarihitoM/UIT-Timetable-Ai-Agent) | Telegram agent that answers questions about the current UIT semester timetable | TypeScript |
-| [**PhoneMCP**](https://github.com/NarihitoM/PhoneMCP) | Local MCP server to control your phone from your laptop | TypeScript, MCP |
-| [**CrawlAi**](https://github.com/NarihitoM/CrawlAi) | Free AI gateway and monitoring dashboard for chatbots | TypeScript |
-| [**Diagram-X**](https://github.com/NarihitoM/Diagram-X) | Online node-based diagram editor for IT students and business | TypeScript |
-| [**HellGrid**](https://github.com/NarihitoM/HellGrid) | 3D first-person survival shooter game | TypeScript |
-
-<details>
-<summary><b>More projects</b></summary>
-<br />
-
-| Project | What it does |
-| --- | --- |
-| [TelegramMCP](https://github.com/NarihitoM/TelegramMCP) | MCP server for Telegram |
-| [LinkedInMCP](https://github.com/NarihitoM/LinkedInMCP) | MCP server for LinkedIn |
-| [RicoAi](https://github.com/NarihitoM/RicoAi) | Personal AI assistant |
-| [Pica](https://github.com/NarihitoM/Pica) | Control and manage your laptop or PC with AI |
-| [FinnytProject](https://github.com/NarihitoM/FinnytProject) | AI-powered finance tracker for monthly income and spending |
-| [Genuine-Ai](https://github.com/NarihitoM/Genuine-Ai) | AI text humanizer and code assistant |
-| [FlaskStudy](https://github.com/NarihitoM/FlaskStudy) | AI study tool for students |
-| [Narihito-Portfolio](https://github.com/NarihitoM/Narihito-Portfolio) | My portfolio with backend and AI integrations |
-
-</details>
-
 ## GitHub stats
 
 <div align="center">
