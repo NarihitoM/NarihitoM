@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://narihito-portfolio.vercel.app"><img width="50" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" /></a>
+  <a href="https://narihito-portfolio.vercel.app"><img width="20" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" /></a>
   <img src="https://img.shields.io/badge/Yangon-Myanmar-1d4ed8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Yangon, Myanmar" />
 </p>
 
@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<a href="https://narihito-portfolio.vercel.app"><img width="50" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" /></a>
+<a href="https://narihito-portfolio.vercel.app"><img width="20" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" /></a>
 <a href="https://github.com/NarihitoM"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:06b6d4,50:1d4ed8,100:0f172a" alt="" width="100%" />
