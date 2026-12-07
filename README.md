@@ -8,6 +8,7 @@
 
 <p>
   <a href="https://narihito-portfolio.vercel.app"><img width="30" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" /></a>
+  <a href="https://narihito-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Yangon-Myanmar-1d4ed8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Yangon, Myanmar" />
 </p>
 
