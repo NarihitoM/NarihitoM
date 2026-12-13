@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hein Htet Aung, AI Engineer and Full Stack Developer" width="100%" />
+<img src="assets/banner.svg" alt="Hein Htet Aung (aka Narihito), AI Engineer and Full Stack Developer" width="100%" />
 
 <a href="https://github.com/NarihitoM">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=AI+Engineer+and+Full+Stack+Developer;3rd+year+CS+student+at+UIT;Developer+of+MultimateAi+Agentic+OS;MCP+servers%2C+AI+agents+and+desktop+apps;TypeScript+%7C+Next.js+%7C+Vue+%7C+Node.js+%7C+LangChain" alt="Typing intro" />
@@ -16,10 +16,10 @@
 ## About me
 
 <p align="center">
-  <img width="320" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung at Maya Bay" />
+  <img width="320" src="assets/hein-htet-aung.jpg" alt="Hein Htet Aung (aka Narihito) at Maya Bay" />
 </p>
 
-- I'm **Hein Htet Aung**, an **AI Engineer** and **Full Stack Developer**
+- I'm **Hein Htet Aung** (aka **Narihito**), an **AI Engineer** and **Full Stack Developer**
 - 3rd year Computer Science student at the **University of Information Technology (UIT)**, Yangon
 - Building **MultimateAi**, an agentic OS style app that connects many AI model providers and services
 - I like turning AI models into tools people actually use: desktop assistants, MCP servers, Telegram agents, and dashboards
